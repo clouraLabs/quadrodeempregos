@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quadro de Empregos - Encontre oportunidades de trabalho">
+    <meta property="og:title" content="Quadro de Empregos">
+    <meta property="og:description" content="Encontre oportunidades de trabalho">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+    <title>Quadro de Empregos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>💼 Quadro de Empregos</h1>
+            <p class="subtitle">Encontre sua próxima oportunidade</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="filters">
+            <input type="text" id="search" placeholder="Buscar por título, empresa ou localização...">
+            <select id="category-filter">
+                <option value="">Todas as categorias</option>
+            </select>
+        </div>
+
+        <div id="jobs-container" class="jobs-grid">
+            <p class="loading">Carregando vagas...</p>
+        </div>
+
+        <div id="no-results" class="no-results" style="display: none;">
+            <p>Nenhuma vaga encontrada.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Quadro de Empregos. Atualizado via GitHub.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

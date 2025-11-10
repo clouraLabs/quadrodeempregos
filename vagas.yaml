@@ -1,0 +1,70 @@
+# Quadro de Empregos - Arquivo de Vagas
+# Para adicionar uma nova vaga, copie o modelo abaixo e preencha os campos.
+# Use 2 espaços para indentação (não use tabs!)
+
+vagas:
+  - titulo: "Desenvolvedor Full Stack"
+    empresa: "Tech Inovação Ltda"
+    localizacao: "São Paulo, SP (Remoto)"
+    categoria: "Tecnologia"
+    descricao: "Buscamos desenvolvedor full stack experiente em React e Node.js para trabalhar em projetos inovadores."
+    link_candidatura: "mailto:rh@techinovacao.com.br?subject=Vaga Desenvolvedor Full Stack"
+
+  - titulo: "Analista de Marketing Digital"
+    empresa: "Marketing Pro"
+    localizacao: "Rio de Janeiro, RJ"
+    categoria: "Marketing"
+    descricao: "Procuramos profissional criativo para gerenciar campanhas de marketing digital e redes sociais."
+    link_candidatura: "mailto:vagas@marketingpro.com.br?subject=Vaga Analista de Marketing"
+
+  - titulo: "Designer UI/UX"
+    empresa: "Design Studio"
+    localizacao: "Remoto"
+    categoria: "Design"
+    descricao: "Designer experiente para criar interfaces intuitivas e experiências excepcionais para nossos clientes."
+    link_candidatura: "mailto:contato@designstudio.com.br?subject=Vaga Designer UI/UX"
+
+  - titulo: "Gerente de Projetos"
+    empresa: "Consultoria Ágil"
+    localizacao: "Belo Horizonte, MG"
+    categoria: "Gestão"
+    descricao: "Profissional com experiência em metodologias ágeis para liderar equipes e projetos de transformação digital."
+    link_candidatura: "mailto:rh@consultoriaagil.com.br?subject=Vaga Gerente de Projetos"
+
+  - titulo: "Desenvolvedor Python"
+    empresa: "Data Science Corp"
+    localizacao: "Remoto"
+    categoria: "Tecnologia"
+    descricao: "Desenvolvedor Python para trabalhar com análise de dados e machine learning em projetos desafiadores."
+    link_candidatura: "mailto:vagas@datasciencecorp.com.br?subject=Vaga Desenvolvedor Python"
+
+# MODELO PARA NOVA VAGA:
+# Copie e cole o modelo abaixo, depois preencha com as informações da vaga
+#
+#  - titulo: "Nome da Vaga"
+#    empresa: "Nome da Empresa"
+#    localizacao: "Cidade, Estado (ou Remoto)"
+#    categoria: "Tecnologia/Marketing/Design/Gestão/Vendas/Outro"
+#    salario: "R$ X.XXX - R$ X.XXX" # OPCIONAL: use formato "R$ X - R$ Y", "A combinar" ou "Não informado"
+#    beneficios: "VT, VR (R$ XX/dia), Plano de saúde, etc." # OPCIONAL: seja específico!
+#    regime_contratacao: "CLT" # OPCIONAL: CLT, PJ, Estágio, etc.
+#    jornada: "40h semanais" # OPCIONAL: especifique se é flexível
+#    nivel_experiencia: "Pleno" # OPCIONAL: Júnior, Pleno, Sênior, etc.
+#    descricao: "Descrição detalhada da vaga e requisitos."
+#    link_candidatura: "mailto:email@empresa.com?subject=Candidatura ou https://link-formulario.com"
+#
+# EXEMPLO COMPLETO:
+#  - titulo: "Desenvolvedor Java"
+#    empresa: "Tech Corp"
+#    localizacao: "São Paulo, SP"
+#    categoria: "Tecnologia"
+#    salario: "R$ 8.000 - R$ 12.000"
+#    beneficios: "VT, VR (R$ 30/dia), Plano Unimed, Gympass, Home office 2x/semana"
+#    regime_contratacao: "CLT"
+#    jornada: "40h semanais (flexível)"
+#    nivel_experiencia: "Pleno"
+#    descricao: "Desenvolvimento de APIs REST com Spring Boot para sistema de e-commerce."
+#    link_candidatura: "mailto:rh@techcorp.com?subject=Vaga Desenvolvedor Java"
+#
+# 🤖 FUTURO: Esses campos extras permitirão que um bot de IA avalie
+#    automaticamente a qualidade da vaga e alerte sobre problemas!
